@@ -1,0 +1,6 @@
+@DashboardContactsApi_HostAddress = http://localhost:5198
+
+GET {{DashboardContactsApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
